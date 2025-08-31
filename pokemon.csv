@@ -1,0 +1,13 @@
+Name,Type,HP,Attack,Defense,Speed,Legendary
+Pikachu,Electric,35,55,40,90,False
+Charizard,Fire,78,84,78,100,False
+Blastoise,Water,79,83,100,78,False
+Venusaur,Grass,80,82,83,80,False
+Mewtwo,Psychic,106,110,90,130,True
+Gengar,Ghost,60,65,60,110,False
+Dragonite,Dragon,91,134,95,80,False
+Snorlax,Normal,160,110,65,30,False
+Alakazam,Psychic,55,50,45,120,False
+Onix,Rock,35,45,160,70,False
+Arcanine,Fire,90,110,80,95,False
+Zapdos,Electric,90,90,85,100,True
